@@ -6,7 +6,7 @@ import { MOVIES } from '../mock-movies';
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [RouterOutlet],
+  imports: [],
   templateUrl: './app.html',  
   styleUrl: './app.css'       
 })
@@ -28,5 +28,4 @@ movieList = signal<Movie[]>(MOVIES);
     );
   }
 
-  
 }
