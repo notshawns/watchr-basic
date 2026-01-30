@@ -1,0 +1,48 @@
+main {
+  font-family: sans-serif;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.movie-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.movie-card {
+  display: flex;
+  border: 1px solid #ddd;
+  padding: 10px;
+  border-radius: 8px;
+  background: white;
+  align-items: center;
+  gap: 20px;
+  transition: 0.3s;
+}
+
+
+.movie-card.watched {
+  background-color: #f0fdf4;
+  opacity: 0.7;
+  border-color: #4ade80;
+}
+
+.movie-card img {
+  width: 80px;
+  border-radius: 4px;
+}
+
+button {
+  padding: 8px 16px;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #2563eb;
+}
